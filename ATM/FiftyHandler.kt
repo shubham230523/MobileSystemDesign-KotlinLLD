@@ -1,0 +1,1 @@
+class FiftyHandler: CashHandler(50)

@@ -1,0 +1,1 @@
+class HundredHandler: CashHandler(100)

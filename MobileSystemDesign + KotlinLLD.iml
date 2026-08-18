@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/ATM" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/AirlineManagementSystem" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/CarRentalSystem" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/CoffeeVendingMachine" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ElevatorSystem" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/FileSystem" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/FoodDeliveryService" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/LibraryManagementSystem" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/LinkedIn" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/LoggerFramework" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/MusicStreamingService" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/OnlineAuctionSystem" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/OnlineStockBrokerageSystem" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ParkingLotSystem" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/PubSubSystem" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/TicketBookingSystemLLD" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/dsa-questions" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
